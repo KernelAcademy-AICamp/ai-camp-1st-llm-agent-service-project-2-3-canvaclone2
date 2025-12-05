@@ -1,0 +1,45 @@
+# Docker ignore file
+# 프로젝트 루트에 배치하여 Docker 빌드 시 제외할 파일 지정
+
+# Git
+.git
+.gitignore
+
+# IDE
+.idea
+.vscode
+*.iml
+
+# Node modules (프론트엔드)
+frontend/node_modules
+frontend/dist
+
+# Maven (백엔드)
+backend/target
+backend/.mvn/wrapper/maven-wrapper.jar
+
+# 로그 파일
+*.log
+logs/
+
+# 임시 파일
+*.tmp
+*.temp
+temp/
+tmp/
+
+# 환경 변수 파일
+.env
+.env.local
+.env.*.local
+
+# 문서
+docs/
+*.md
+!README.md
+
+# 기타
+@clone/
+*.py
+__pycache__/
+

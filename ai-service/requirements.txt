@@ -1,0 +1,33 @@
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+sqlalchemy>=2.0.25
+pymysql>=1.1.0
+cryptography>=42.0.0
+kafka-python>=2.0.2
+python-dotenv>=1.0.0
+pydantic>=2.9.0
+pydantic-settings>=2.1.0
+httpx>=0.26.0
+aiofiles>=23.2.1
+deep-translator>=1.11.4
+Pillow>=10.0.0
+# Papago API는 httpx로 직접 호출 (별도 라이브러리 불필요)
+
+# 이미지 업스케일 라이브러리 (선택사항)
+# 기본 업스케일: Pillow (위에 포함됨)
+# 고품질 업스케일 (선택사항): Real-ESRGAN 설치 시 아래 주석 해제
+# realesrgan>=0.3.0
+# basicsr>=1.4.2
+# opencv-python>=4.8.0  # OpenCV 방법 사용 시
+
+# 이미지 배경 제거 라이브러리 (선택사항)
+# AI 기반 고품질 배경 제거: rembg 설치 시 아래 주석 해제
+# rembg>=2.0.50
+# opencv-python>=4.8.0  # OpenCV 방법 사용 시 (위에 이미 있으면 중복 불필요)
+
+# 동영상 배경 제거 라이브러리 (선택사항)
+# AI 기반 고품질 동영상 배경 제거: rembg + moviepy 설치 시 아래 주석 해제
+# moviepy>=1.0.3  # 동영상 처리용
+# rembg>=2.0.50  # 이미지 배경 제거 (위에 이미 있으면 중복 불필요)
+# ffmpeg-python>=0.2.0  # FFmpeg Python 래퍼 (선택사항, 크로마키 제거용)
+

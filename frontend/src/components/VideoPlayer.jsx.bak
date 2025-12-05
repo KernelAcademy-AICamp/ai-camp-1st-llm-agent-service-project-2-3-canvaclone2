@@ -1,0 +1,157 @@
+import { useEffect, useRef } from 'react'
+import videojs from 'video.js'
+import 'video.js/dist/video-js.css'
+import '@videojs/themes/dist/sea/index.css'
+
+/**
+ * Video.js를 사용한 비디오 플레이어 컴포넌트
+ * 버퍼링 최적화 및 HLS 스트리밍 지원
+ */
+export default function VideoPlayer({ 
+  hlsPlaylistUrl, 
+  originalFileUrl, 
+  thumbnailUrl,
+  options = {} 
+}) {
+  const videoRef = useRef(null)
+  const playerRef = useRef(null)
+
+  useEffect(() => {
+    // Video.js 플레이어 초기화
+    if (videoRef.current && !playerRef.current) {
+      const videoElement = videoRef.current
+
+      const defaultOptions = {
+        controls: true,
+        responsive: true,
+        fluid: true,
+        fill: true,
+        preload: 'auto',
+        poster: thumbnailUrl || undefined, // 썸네일이 없어도 undefined로 설정
+        // 버퍼링 최적화 설정
+        html5: {
+          vhs: {
+            // HLS 버퍼링 최적화
+            overrideNative: true,
+            // 최대 버퍼 길이 (초)
+            maxBufferLength: 30,
+            // 최대 버퍼 크기 (바이트)
+            maxBufferSize: 60 * 1000 * 1000, // 60MB
+            // 버퍼 고갈 시 대기 시간
+            bufferLowWaterLine: 10,
+            // 버퍼 충분 시 재생 시작
+            bufferHighWaterLine: 20,
+            // 세그먼트 로딩 타임아웃
+            segmentRequestTimeout: 10000,
+            // 매니페스트 로딩 타임아웃
+            manifestRequestTimeout: 10000,
+          },
+          nativeVideoTracks: false,
+          nativeAudioTracks: false,
+          nativeTextTracks: false,
+        },
+        // 적응형 비트레이트 스트리밍 활성화
+        playbackRates: [0.5, 1, 1.25, 1.5, 2],
+        ...options,
+      }
+
+      // Video.js 플레이어 생성
+      playerRef.current = videojs(videoElement, defaultOptions, () => {
+        // 플레이어 준비 완료
+        console.log('Video.js player is ready')
+      })
+
+      // 소스 설정
+      if (hlsPlaylistUrl) {
+        playerRef.current.src({
+          src: hlsPlaylistUrl,
+          type: 'application/x-mpegURL',
+        })
+      } else if (originalFileUrl) {
+        playerRef.current.src({
+          src: originalFileUrl,
+          type: 'video/mp4',
+        })
+      }
+
+      // 에러 핸들링
+      playerRef.current.on('error', () => {
+        const error = playerRef.current.error()
+        console.error('Video.js error:', error)
+        
+        // HLS 실패 시 MP4로 폴백
+        if (hlsPlaylistUrl && originalFileUrl && error?.code === 4) {
+          console.log('HLS failed, falling back to MP4')
+          playerRef.current.src({
+            src: originalFileUrl,
+            type: 'video/mp4',
+          })
+        }
+      })
+
+      // 버퍼링 이벤트 모니터링
+      playerRef.current.on('waiting', () => {
+        console.log('Video is buffering...')
+      })
+
+      playerRef.current.on('canplay', () => {
+        console.log('Video can start playing')
+      })
+
+      playerRef.current.on('progress', () => {
+        const buffered = playerRef.current.buffered()
+        if (buffered.length > 0) {
+          const bufferedEnd = buffered.end(buffered.length - 1)
+          const duration = playerRef.current.duration()
+          if (duration > 0) {
+            const bufferedPercent = (bufferedEnd / duration) * 100
+            console.log(`Buffered: ${bufferedPercent.toFixed(1)}%`)
+          }
+        }
+      })
+    }
+
+    // 클린업
+    return () => {
+      if (playerRef.current) {
+        playerRef.current.dispose()
+        playerRef.current = null
+      }
+    }
+  }, [hlsPlaylistUrl, originalFileUrl, thumbnailUrl, options])
+
+  // 소스 변경 시 업데이트
+  useEffect(() => {
+    if (playerRef.current) {
+      if (hlsPlaylistUrl) {
+        playerRef.current.src({
+          src: hlsPlaylistUrl,
+          type: 'application/x-mpegURL',
+        })
+      } else if (originalFileUrl) {
+        playerRef.current.src({
+          src: originalFileUrl,
+          type: 'video/mp4',
+        })
+      }
+    }
+  }, [hlsPlaylistUrl, originalFileUrl])
+
+  return (
+    <div data-vjs-player className="relative bg-black">
+      {/* 썸네일이 없을 때 플레이스홀더 */}
+      {!thumbnailUrl && (
+        <div className="absolute inset-0 flex items-center justify-center bg-gray-900 pointer-events-none z-0">
+          <div className="text-gray-500 text-sm">썸네일 생성 중...</div>
+        </div>
+      )}
+      <video
+        ref={videoRef}
+        className="video-js vjs-big-play-centered vjs-theme-sea relative z-10"
+        playsInline
+        poster={thumbnailUrl || undefined}
+      />
+    </div>
+  )
+}
+

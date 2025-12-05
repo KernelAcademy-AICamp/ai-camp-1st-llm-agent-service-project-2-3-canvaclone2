@@ -1,0 +1,55 @@
+/Users/test/KUS_Folder/Canva/BananaClone/ai-service/main.py:100: DeprecationWarning: 
+        on_event is deprecated, use lifespan event handlers instead.
+
+        Read more about it in the
+        [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+        
+  @app.on_event("startup")
+/Users/test/KUS_Folder/Canva/BananaClone/ai-service/main.py:144: DeprecationWarning: 
+        on_event is deprecated, use lifespan event handlers instead.
+
+        Read more about it in the
+        [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+        
+  @app.on_event("shutdown")
+2025-12-05 12:27:50,816 - __main__ - INFO - Starting AI Service on port 8001...
+INFO:     Started server process [57796]
+INFO:     Waiting for application startup.
+2025-12-05 12:27:50,865 - __main__ - INFO - Starting AI Service...
+2025-12-05 12:27:50,868 - kafka.conn - INFO - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=localhost:9094 <connecting> [IPv6 ('::1', 9094, 0, 0)]>: connecting to localhost:9094 [('::1', 9094, 0, 0) IPv6]
+2025-12-05 12:27:50,871 - kafka.conn - INFO - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=localhost:9094 <checking_api_versions_recv> [IPv6 ('::1', 9094, 0, 0)]>: Broker version identified as 2.6
+2025-12-05 12:27:50,871 - kafka.conn - INFO - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=localhost:9094 <connected> [IPv6 ('::1', 9094, 0, 0)]>: Connection complete.
+2025-12-05 12:27:50,872 - kafka.conn - INFO - <BrokerConnection client_id=kafka-python-2.3.0, node_id=bootstrap-0 host=localhost:9094 <connecting> [IPv6 ('::1', 9094, 0, 0)]>: connecting to localhost:9094 [('::1', 9094, 0, 0) IPv6]
+2025-12-05 12:27:50,875 - kafka.conn - INFO - <BrokerConnection client_id=kafka-python-2.3.0, node_id=bootstrap-0 host=localhost:9094 <checking_api_versions_recv> [IPv6 ('::1', 9094, 0, 0)]>: Broker version identified as 2.6
+2025-12-05 12:27:50,875 - kafka.conn - INFO - <BrokerConnection client_id=kafka-python-2.3.0, node_id=bootstrap-0 host=localhost:9094 <connected> [IPv6 ('::1', 9094, 0, 0)]>: Connection complete.
+2025-12-05 12:27:50,875 - kafka.coordinator.heartbeat - WARNING - heartbeat_interval_ms is high relative to session_timeout_ms (3000 v 6000). Recommend heartbeat interval less than 1/3rd of session timeout
+2025-12-05 12:27:50,876 - kafka.consumer.subscription_state - INFO - Updating subscribed topics to: ('ai-generation-requests',)
+2025-12-05 12:27:50,876 - __main__ - INFO - Starting to consume messages from topic: ai-generation-requests
+2025-12-05 12:27:50,876 - __main__ - INFO - Kafka consumer started successfully
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8001 (Press CTRL+C to quit)
+2025-12-05 12:27:50,878 - kafka.conn - INFO - <BrokerConnection client_id=kafka-python-2.3.0, node_id=1 host=localhost:9094 <connecting> [IPv6 ('::1', 9094, 0, 0)]>: connecting to localhost:9094 [('::1', 9094, 0, 0) IPv6]
+2025-12-05 12:27:50,983 - kafka.conn - INFO - <BrokerConnection client_id=kafka-python-2.3.0, node_id=1 host=localhost:9094 <connected> [IPv6 ('::1', 9094, 0, 0)]>: Connection complete.
+2025-12-05 12:27:50,983 - kafka.conn - INFO - <BrokerConnection client_id=kafka-python-2.3.0, node_id=bootstrap-0 host=localhost:9094 <connected> [IPv6 ('::1', 9094, 0, 0)]>: Closing connection. 
+2025-12-05 12:27:51,089 - kafka.cluster - INFO - Coordinator for group/ai-service-group is BrokerMetadata(nodeId='coordinator-1', host='localhost', port=9094, rack=None)
+2025-12-05 12:27:51,089 - kafka.coordinator - INFO - Discovered coordinator coordinator-1 for group ai-service-group
+2025-12-05 12:27:51,089 - kafka.coordinator.heartbeat - INFO - Starting new heartbeat thread
+2025-12-05 12:27:51,090 - kafka.coordinator.consumer - INFO - Revoking previously assigned partitions set() for group ai-service-group
+2025-12-05 12:27:51,090 - kafka.coordinator - INFO - Failed to join group ai-service-group: NodeNotReadyError: coordinator-1
+2025-12-05 12:27:51,091 - kafka.conn - INFO - <BrokerConnection client_id=kafka-python-2.3.0, node_id=coordinator-1 host=localhost:9094 <connecting> [IPv6 ('::1', 9094, 0, 0)]>: connecting to localhost:9094 [('::1', 9094, 0, 0) IPv6]
+2025-12-05 12:27:51,196 - kafka.coordinator - INFO - Failed to join group ai-service-group: NodeNotReadyError: coordinator-1
+2025-12-05 12:27:51,196 - kafka.conn - INFO - <BrokerConnection client_id=kafka-python-2.3.0, node_id=coordinator-1 host=localhost:9094 <connected> [IPv6 ('::1', 9094, 0, 0)]>: Connection complete.
+2025-12-05 12:27:51,301 - kafka.coordinator - INFO - (Re-)joining group ai-service-group
+2025-12-05 12:27:51,303 - kafka.coordinator - INFO - Received member id kafka-python-2.3.0-8ed0f6c6-1a80-40d9-bb4c-269122e24d9f for group ai-service-group; will retry join-group
+2025-12-05 12:27:51,304 - kafka.coordinator - INFO - Failed to join group ai-service-group: [Error 79] MemberIdRequiredError
+2025-12-05 12:27:51,304 - kafka.coordinator - INFO - (Re-)joining group ai-service-group
+2025-12-05 12:27:54,308 - kafka.coordinator - INFO - Successfully joined group ai-service-group <Generation 1 (member_id: kafka-python-2.3.0-8ed0f6c6-1a80-40d9-bb4c-269122e24d9f, protocol: range)>
+2025-12-05 12:27:54,308 - kafka.coordinator - INFO - Elected group leader -- performing partition assignments using range
+2025-12-05 12:27:54,310 - kafka.consumer.subscription_state - INFO - Updated partition assignment: [TopicPartition(topic='ai-generation-requests', partition=0), TopicPartition(topic='ai-generation-requests', partition=1), TopicPartition(topic='ai-generation-requests', partition=2)]
+2025-12-05 12:27:54,310 - kafka.coordinator.consumer - INFO - Setting newly assigned partitions {TopicPartition(topic='ai-generation-requests', partition=0), TopicPartition(topic='ai-generation-requests', partition=1), TopicPartition(topic='ai-generation-requests', partition=2)} for group ai-service-group
+2025-12-05 12:27:54,313 - kafka.consumer.fetcher - INFO - Resetting offset for partition TopicPartition(topic='ai-generation-requests', partition=0) to offset 0.
+2025-12-05 12:27:54,313 - kafka.consumer.fetcher - INFO - Resetting offset for partition TopicPartition(topic='ai-generation-requests', partition=1) to offset 0.
+2025-12-05 12:27:54,313 - kafka.consumer.fetcher - INFO - Resetting offset for partition TopicPartition(topic='ai-generation-requests', partition=2) to offset 0.
+2025-12-05 12:32:50,879 - kafka.conn - INFO - <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=localhost:9094 <connecting> [IPv6 ('::1', 9094, 0, 0)]>: connecting to localhost:9094 [('::1', 9094, 0, 0) IPv6]
+2025-12-05 12:32:50,879 - kafka.conn - INFO - <BrokerConnection client_id=kafka-python-producer-1, node_id=1 host=localhost:9094 <connected> [IPv6 ('::1', 9094, 0, 0)]>: Connection complete.
+2025-12-05 12:32:50,879 - kafka.conn - INFO - <BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=localhost:9094 <connected> [IPv6 ('::1', 9094, 0, 0)]>: Closing connection. 

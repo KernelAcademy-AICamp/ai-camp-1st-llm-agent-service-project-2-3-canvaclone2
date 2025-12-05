@@ -1,0 +1,995 @@
+
+> bbanana-frontend@1.0.0 dev
+> vite
+
+
+  VITE v6.4.1  ready in 216 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+오후 2:28:14 [vite] (client) hmr update /src/pages/AdminPage.jsx, /src/index.css
+오후 2:28:14 [vite] Internal server error: /Users/test/KUS_Folder/Canva/BananaClone/frontend/src/pages/AdminPage.jsx: Adjacent JSX elements must be wrapped in an enclosing tag. Did you want a JSX fragment <>...</>? (992:4)
+
+  990 |         )}
+  991 |       </div>
+> 992 |     </div>
+      |     ^
+  993 |   )
+  994 | }
+  995 |
+  Plugin: vite:react-babel
+  File: /Users/test/KUS_Folder/Canva/BananaClone/frontend/src/pages/AdminPage.jsx:992:4
+  990|          )}
+  991|        </div>
+  992|      </div>
+     |      ^
+  993|    )
+  994|  }
+      at constructor (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:367:19)
+      at JSXParserMixin.raise (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:6624:19)
+      at JSXParserMixin.jsxParseElementAt (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4771:18)
+      at JSXParserMixin.jsxParseElement (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4778:17)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4788:19)
+      at JSXParserMixin.parseExprSubscripts (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOps (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10968:23)
+      at JSXParserMixin.parseMaybeConditional (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at /Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:39
+      at JSXParserMixin.allowInAnd (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12567:17)
+      at JSXParserMixin.parseParenAndDistinguishExpression (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11747:28)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11395:23)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4793:20)
+      at JSXParserMixin.parseExprSubscripts (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOpBaseRightExpr (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11050:34)
+      at JSXParserMixin.parseExprOpRightExpr (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11045:21)
+      at JSXParserMixin.parseExprOp (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11011:27)
+      at JSXParserMixin.parseExprOp (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11017:21)
+      at JSXParserMixin.parseExprOps (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10972:17)
+      at JSXParserMixin.parseMaybeConditional (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at JSXParserMixin.parseExpressionBase (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10848:23)
+      at /Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10844:39
+      at JSXParserMixin.allowInAnd (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseExpression (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10844:17)
+      at JSXParserMixin.jsxParseExpressionContainer (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4661:31)
+      at JSXParserMixin.jsxParseElementAt (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4740:36)
+      at JSXParserMixin.jsxParseElementAt (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4727:32)
+      at JSXParserMixin.jsxParseElement (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4778:17)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4788:19)
+      at JSXParserMixin.parseExprSubscripts (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOps (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10968:23)
+      at JSXParserMixin.parseMaybeConditional (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at /Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:39
+      at JSXParserMixin.allowInAnd (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12567:17)
+오후 2:28:14 [vite] Internal server error: /Users/test/KUS_Folder/Canva/BananaClone/frontend/src/pages/AdminPage.jsx: Adjacent JSX elements must be wrapped in an enclosing tag. Did you want a JSX fragment <>...</>? (992:4)
+
+  990 |         )}
+  991 |       </div>
+> 992 |     </div>
+      |     ^
+  993 |   )
+  994 | }
+  995 |
+  Plugin: vite:react-babel
+  File: /Users/test/KUS_Folder/Canva/BananaClone/frontend/src/pages/AdminPage.jsx:992:4
+  990|          )}
+  991|        </div>
+  992|      </div>
+     |      ^
+  993|    )
+  994|  }
+      at constructor (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:367:19)
+      at JSXParserMixin.raise (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:6624:19)
+      at JSXParserMixin.jsxParseElementAt (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4771:18)
+      at JSXParserMixin.jsxParseElement (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4778:17)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4788:19)
+      at JSXParserMixin.parseExprSubscripts (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOps (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10968:23)
+      at JSXParserMixin.parseMaybeConditional (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at /Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:39
+      at JSXParserMixin.allowInAnd (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12567:17)
+      at JSXParserMixin.parseParenAndDistinguishExpression (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11747:28)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11395:23)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4793:20)
+      at JSXParserMixin.parseExprSubscripts (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOpBaseRightExpr (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11050:34)
+      at JSXParserMixin.parseExprOpRightExpr (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11045:21)
+      at JSXParserMixin.parseExprOp (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11011:27)
+      at JSXParserMixin.parseExprOp (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11017:21)
+      at JSXParserMixin.parseExprOps (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10972:17)
+      at JSXParserMixin.parseMaybeConditional (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at JSXParserMixin.parseExpressionBase (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10848:23)
+      at /Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10844:39
+      at JSXParserMixin.allowInAnd (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseExpression (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10844:17)
+      at JSXParserMixin.jsxParseExpressionContainer (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4661:31)
+      at JSXParserMixin.jsxParseElementAt (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4740:36)
+      at JSXParserMixin.jsxParseElementAt (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4727:32)
+      at JSXParserMixin.jsxParseElement (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4778:17)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4788:19)
+      at JSXParserMixin.parseExprSubscripts (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOps (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10968:23)
+      at JSXParserMixin.parseMaybeConditional (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at /Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:39
+      at JSXParserMixin.allowInAnd (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12567:17)
+오후 2:28:18 [vite] (client) hmr update /src/pages/AdminPage.jsx, /src/index.css
+오후 2:28:24 [vite] (client) hmr update /src/pages/AdminPage.jsx, /src/index.css
+오후 2:31:25 [vite] (client) hmr update /src/pages/LoginPage.jsx, /src/index.css, /src/pages/AIBoardPage.jsx, /src/pages/PaymentFailPage.jsx, /src/pages/PrivacyPolicyPage.jsx, /src/pages/AboutPage.jsx, /src/pages/PaymentSuccessPage.jsx, /src/pages/CreditPurchasePage.jsx, /src/pages/TermsOfServicePage.jsx, /src/pages/AIServicesPage.jsx, /src/pages/VideoListPage.jsx, /src/pages/CreatorLoungePage.jsx, /src/pages/SubscriptionPage.jsx, /src/pages/VideoUploadPage.jsx, /src/pages/LinkListPage.jsx, /src/pages/VideoPlayerPage.jsx, /src/pages/AdminPage.jsx, /src/pages/AIGenerationPage.jsx, /src/components/Header.jsx, /src/components/Footer.jsx, /src/components/HistoryDialog.jsx, /src/components/ModelOptionsDialog.jsx, /src/components/CameraPresetDialog.jsx, /src/components/LightingPresetDialog.jsx, /src/components/ActionPresetDialog.jsx
+오후 2:31:29 [vite] (client) hmr update /src/pages/LoginPage.jsx, /src/index.css, /src/pages/AIBoardPage.jsx, /src/pages/PaymentFailPage.jsx, /src/pages/PrivacyPolicyPage.jsx, /src/pages/AboutPage.jsx, /src/pages/PaymentSuccessPage.jsx, /src/pages/CreditPurchasePage.jsx, /src/pages/TermsOfServicePage.jsx, /src/pages/AIServicesPage.jsx, /src/pages/VideoListPage.jsx, /src/pages/CreatorLoungePage.jsx, /src/pages/SubscriptionPage.jsx, /src/pages/VideoUploadPage.jsx, /src/pages/LinkListPage.jsx, /src/pages/VideoPlayerPage.jsx, /src/pages/AdminPage.jsx, /src/pages/AIGenerationPage.jsx, /src/components/Header.jsx, /src/components/Footer.jsx, /src/components/HistoryDialog.jsx, /src/components/ModelOptionsDialog.jsx, /src/components/CameraPresetDialog.jsx, /src/components/LightingPresetDialog.jsx, /src/components/ActionPresetDialog.jsx
+오후 2:31:32 [vite] (client) hmr update /src/pages/AdminPage.jsx, /src/index.css
+오후 2:31:34 [vite] (client) hmr update /src/pages/AdminPage.jsx, /src/index.css
+오후 2:31:35 [vite] (client) hmr update /src/pages/AdminPage.jsx, /src/index.css
+오후 2:32:41 [vite] (client) hmr update /src/pages/LoginPage.jsx, /src/index.css, /src/pages/AIBoardPage.jsx, /src/pages/PaymentFailPage.jsx, /src/pages/PrivacyPolicyPage.jsx, /src/pages/AboutPage.jsx, /src/pages/PaymentSuccessPage.jsx, /src/pages/CreditPurchasePage.jsx, /src/pages/TermsOfServicePage.jsx, /src/pages/AIServicesPage.jsx, /src/pages/VideoListPage.jsx, /src/pages/CreatorLoungePage.jsx, /src/pages/SubscriptionPage.jsx, /src/pages/VideoUploadPage.jsx, /src/pages/LinkListPage.jsx, /src/pages/VideoPlayerPage.jsx, /src/pages/AdminPage.jsx, /src/pages/AIGenerationPage.jsx, /src/components/Header.jsx, /src/components/Footer.jsx, /src/components/HistoryDialog.jsx, /src/components/ModelOptionsDialog.jsx, /src/components/CameraPresetDialog.jsx, /src/components/LightingPresetDialog.jsx, /src/components/ActionPresetDialog.jsx
+오후 2:32:41 [vite] (client) hmr update /src/pages/AdminPage.jsx, /src/index.css
+오후 2:34:31 [vite] (client) hmr update /src/pages/AdminPage.jsx, /src/index.css
+오후 2:34:35 [vite] (client) hmr update /src/pages/AdminPage.jsx, /src/index.css
+오후 2:34:37 [vite] (client) hmr update /src/pages/LoginPage.jsx, /src/index.css, /src/pages/AIBoardPage.jsx, /src/pages/PaymentFailPage.jsx, /src/pages/PrivacyPolicyPage.jsx, /src/pages/AboutPage.jsx, /src/pages/PaymentSuccessPage.jsx, /src/pages/CreditPurchasePage.jsx, /src/pages/TermsOfServicePage.jsx, /src/pages/AIServicesPage.jsx, /src/pages/VideoListPage.jsx, /src/pages/CreatorLoungePage.jsx, /src/pages/SubscriptionPage.jsx, /src/pages/VideoUploadPage.jsx, /src/pages/LinkListPage.jsx, /src/pages/VideoPlayerPage.jsx, /src/pages/AdminPage.jsx, /src/pages/AIGenerationPage.jsx, /src/components/Header.jsx, /src/components/Footer.jsx, /src/components/HistoryDialog.jsx, /src/components/ModelOptionsDialog.jsx, /src/components/CameraPresetDialog.jsx, /src/components/LightingPresetDialog.jsx, /src/components/ActionPresetDialog.jsx
+오후 2:34:39 [vite] (client) hmr update /src/pages/LoginPage.jsx, /src/index.css, /src/pages/AIBoardPage.jsx, /src/pages/PaymentFailPage.jsx, /src/pages/PrivacyPolicyPage.jsx, /src/pages/AboutPage.jsx, /src/pages/PaymentSuccessPage.jsx, /src/pages/CreditPurchasePage.jsx, /src/pages/TermsOfServicePage.jsx, /src/pages/AIServicesPage.jsx, /src/pages/VideoListPage.jsx, /src/pages/CreatorLoungePage.jsx, /src/pages/SubscriptionPage.jsx, /src/pages/VideoUploadPage.jsx, /src/pages/LinkListPage.jsx, /src/pages/VideoPlayerPage.jsx, /src/pages/AdminPage.jsx, /src/pages/AIGenerationPage.jsx, /src/components/Header.jsx, /src/components/Footer.jsx, /src/components/HistoryDialog.jsx, /src/components/ModelOptionsDialog.jsx, /src/components/CameraPresetDialog.jsx, /src/components/LightingPresetDialog.jsx, /src/components/ActionPresetDialog.jsx
+오후 2:34:40 [vite] (client) hmr update /src/pages/LoginPage.jsx, /src/index.css, /src/pages/AIBoardPage.jsx, /src/pages/PaymentFailPage.jsx, /src/pages/PrivacyPolicyPage.jsx, /src/pages/AboutPage.jsx, /src/pages/PaymentSuccessPage.jsx, /src/pages/CreditPurchasePage.jsx, /src/pages/TermsOfServicePage.jsx, /src/pages/AIServicesPage.jsx, /src/pages/VideoListPage.jsx, /src/pages/CreatorLoungePage.jsx, /src/pages/SubscriptionPage.jsx, /src/pages/VideoUploadPage.jsx, /src/pages/LinkListPage.jsx, /src/pages/VideoPlayerPage.jsx, /src/pages/AdminPage.jsx, /src/pages/AIGenerationPage.jsx, /src/components/Header.jsx, /src/components/Footer.jsx, /src/components/HistoryDialog.jsx, /src/components/ModelOptionsDialog.jsx, /src/components/CameraPresetDialog.jsx, /src/components/LightingPresetDialog.jsx, /src/components/ActionPresetDialog.jsx
+오후 2:35:14 [vite] (client) hmr update /src/pages/AdminPage.jsx, /src/index.css
+오후 2:35:14 [vite] (client) hmr update /src/pages/LoginPage.jsx, /src/index.css, /src/pages/AIBoardPage.jsx, /src/pages/PaymentFailPage.jsx, /src/pages/PrivacyPolicyPage.jsx, /src/pages/AboutPage.jsx, /src/pages/PaymentSuccessPage.jsx, /src/pages/CreditPurchasePage.jsx, /src/pages/TermsOfServicePage.jsx, /src/pages/AIServicesPage.jsx, /src/pages/VideoListPage.jsx, /src/pages/CreatorLoungePage.jsx, /src/pages/SubscriptionPage.jsx, /src/pages/VideoUploadPage.jsx, /src/pages/LinkListPage.jsx, /src/pages/VideoPlayerPage.jsx, /src/pages/AdminPage.jsx, /src/pages/AIGenerationPage.jsx, /src/components/Header.jsx, /src/components/Footer.jsx, /src/components/HistoryDialog.jsx, /src/components/ModelOptionsDialog.jsx, /src/components/CameraPresetDialog.jsx, /src/components/LightingPresetDialog.jsx, /src/components/ActionPresetDialog.jsx
+오후 2:37:35 [vite] (client) hmr update /src/pages/AdminPage.jsx, /src/index.css
+오후 2:37:46 [vite] (client) hmr update /src/pages/AdminPage.jsx, /src/index.css
+오후 2:37:52 [vite] (client) hmr update /src/pages/AdminPage.jsx, /src/index.css
+오후 2:37:52 [vite] Internal server error: /Users/test/KUS_Folder/Canva/BananaClone/frontend/src/pages/AdminPage.jsx: Adjacent JSX elements must be wrapped in an enclosing tag. Did you want a JSX fragment <>...</>? (563:10)
+
+  561 |             )}
+  562 |           </div>
+> 563 |           </div>
+      |           ^
+  564 |         )}
+  565 |
+  566 |         {/* 이미지 관리 */}
+  Plugin: vite:react-babel
+  File: /Users/test/KUS_Folder/Canva/BananaClone/frontend/src/pages/AdminPage.jsx:563:10
+  561|              )}
+  562|            </div>
+  563|            </div>
+     |            ^
+  564|          )}
+  565|  
+      at constructor (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:367:19)
+      at JSXParserMixin.raise (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:6624:19)
+      at JSXParserMixin.jsxParseElementAt (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4771:18)
+      at JSXParserMixin.jsxParseElement (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4778:17)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4788:19)
+      at JSXParserMixin.parseExprSubscripts (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOps (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10968:23)
+      at JSXParserMixin.parseMaybeConditional (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at /Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:39
+      at JSXParserMixin.allowInAnd (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12567:17)
+      at JSXParserMixin.parseParenAndDistinguishExpression (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11747:28)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11395:23)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4793:20)
+      at JSXParserMixin.parseExprSubscripts (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOpBaseRightExpr (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11050:34)
+      at JSXParserMixin.parseExprOpRightExpr (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11045:21)
+      at JSXParserMixin.parseExprOp (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11011:27)
+      at JSXParserMixin.parseExprOp (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11017:21)
+      at JSXParserMixin.parseExprOps (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10972:17)
+      at JSXParserMixin.parseMaybeConditional (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at JSXParserMixin.parseExpressionBase (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10848:23)
+      at /Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10844:39
+      at JSXParserMixin.allowInAnd (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseExpression (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10844:17)
+      at JSXParserMixin.jsxParseExpressionContainer (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4661:31)
+      at JSXParserMixin.jsxParseElementAt (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4740:36)
+      at JSXParserMixin.jsxParseElementAt (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4727:32)
+      at JSXParserMixin.jsxParseElement (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4778:17)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4788:19)
+      at JSXParserMixin.parseExprSubscripts (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOps (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10968:23)
+      at JSXParserMixin.parseMaybeConditional (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at /Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:39
+      at JSXParserMixin.allowInAnd (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12567:17)
+오후 2:37:52 [vite] Internal server error: /Users/test/KUS_Folder/Canva/BananaClone/frontend/src/pages/AdminPage.jsx: Adjacent JSX elements must be wrapped in an enclosing tag. Did you want a JSX fragment <>...</>? (563:10)
+
+  561 |             )}
+  562 |           </div>
+> 563 |           </div>
+      |           ^
+  564 |         )}
+  565 |
+  566 |         {/* 이미지 관리 */}
+  Plugin: vite:react-babel
+  File: /Users/test/KUS_Folder/Canva/BananaClone/frontend/src/pages/AdminPage.jsx:563:10
+  561|              )}
+  562|            </div>
+  563|            </div>
+     |            ^
+  564|          )}
+  565|  
+      at constructor (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:367:19)
+      at JSXParserMixin.raise (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:6624:19)
+      at JSXParserMixin.jsxParseElementAt (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4771:18)
+      at JSXParserMixin.jsxParseElement (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4778:17)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4788:19)
+      at JSXParserMixin.parseExprSubscripts (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOps (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10968:23)
+      at JSXParserMixin.parseMaybeConditional (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at /Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:39
+      at JSXParserMixin.allowInAnd (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12567:17)
+      at JSXParserMixin.parseParenAndDistinguishExpression (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11747:28)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11395:23)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4793:20)
+      at JSXParserMixin.parseExprSubscripts (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOpBaseRightExpr (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11050:34)
+      at JSXParserMixin.parseExprOpRightExpr (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11045:21)
+      at JSXParserMixin.parseExprOp (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11011:27)
+      at JSXParserMixin.parseExprOp (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11017:21)
+      at JSXParserMixin.parseExprOps (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10972:17)
+      at JSXParserMixin.parseMaybeConditional (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at JSXParserMixin.parseExpressionBase (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10848:23)
+      at /Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10844:39
+      at JSXParserMixin.allowInAnd (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseExpression (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10844:17)
+      at JSXParserMixin.jsxParseExpressionContainer (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4661:31)
+      at JSXParserMixin.jsxParseElementAt (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4740:36)
+      at JSXParserMixin.jsxParseElementAt (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4727:32)
+      at JSXParserMixin.jsxParseElement (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4778:17)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4788:19)
+      at JSXParserMixin.parseExprSubscripts (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOps (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10968:23)
+      at JSXParserMixin.parseMaybeConditional (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at /Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:39
+      at JSXParserMixin.allowInAnd (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12567:17)
+오후 2:38:00 [vite] (client) hmr update /src/pages/AdminPage.jsx, /src/index.css
+오후 2:38:00 [vite] Internal server error: /Users/test/KUS_Folder/Canva/BananaClone/frontend/src/pages/AdminPage.jsx: Adjacent JSX elements must be wrapped in an enclosing tag. Did you want a JSX fragment <>...</>? (563:10)
+
+  561 |             )}
+  562 |           </div>
+> 563 |           </div>
+      |           ^
+  564 |         )}
+  565 |
+  566 |         {/* 이미지 관리 */}
+  Plugin: vite:react-babel
+  File: /Users/test/KUS_Folder/Canva/BananaClone/frontend/src/pages/AdminPage.jsx:563:10
+  561|              )}
+  562|            </div>
+  563|            </div>
+     |            ^
+  564|          )}
+  565|  
+      at constructor (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:367:19)
+      at JSXParserMixin.raise (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:6624:19)
+      at JSXParserMixin.jsxParseElementAt (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4771:18)
+      at JSXParserMixin.jsxParseElement (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4778:17)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4788:19)
+      at JSXParserMixin.parseExprSubscripts (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOps (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10968:23)
+      at JSXParserMixin.parseMaybeConditional (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at /Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:39
+      at JSXParserMixin.allowInAnd (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12567:17)
+      at JSXParserMixin.parseParenAndDistinguishExpression (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11747:28)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11395:23)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4793:20)
+      at JSXParserMixin.parseExprSubscripts (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOpBaseRightExpr (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11050:34)
+      at JSXParserMixin.parseExprOpRightExpr (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11045:21)
+      at JSXParserMixin.parseExprOp (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11011:27)
+      at JSXParserMixin.parseExprOp (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11017:21)
+      at JSXParserMixin.parseExprOps (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10972:17)
+      at JSXParserMixin.parseMaybeConditional (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at JSXParserMixin.parseExpressionBase (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10848:23)
+      at /Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10844:39
+      at JSXParserMixin.allowInAnd (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseExpression (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10844:17)
+      at JSXParserMixin.jsxParseExpressionContainer (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4661:31)
+      at JSXParserMixin.jsxParseElementAt (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4740:36)
+      at JSXParserMixin.jsxParseElementAt (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4727:32)
+      at JSXParserMixin.jsxParseElement (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4778:17)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4788:19)
+      at JSXParserMixin.parseExprSubscripts (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOps (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10968:23)
+      at JSXParserMixin.parseMaybeConditional (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at /Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:39
+      at JSXParserMixin.allowInAnd (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12567:17)
+오후 2:38:00 [vite] Internal server error: /Users/test/KUS_Folder/Canva/BananaClone/frontend/src/pages/AdminPage.jsx: Adjacent JSX elements must be wrapped in an enclosing tag. Did you want a JSX fragment <>...</>? (563:10)
+
+  561 |             )}
+  562 |           </div>
+> 563 |           </div>
+      |           ^
+  564 |         )}
+  565 |
+  566 |         {/* 이미지 관리 */}
+  Plugin: vite:react-babel
+  File: /Users/test/KUS_Folder/Canva/BananaClone/frontend/src/pages/AdminPage.jsx:563:10
+  561|              )}
+  562|            </div>
+  563|            </div>
+     |            ^
+  564|          )}
+  565|  
+      at constructor (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:367:19)
+      at JSXParserMixin.raise (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:6624:19)
+      at JSXParserMixin.jsxParseElementAt (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4771:18)
+      at JSXParserMixin.jsxParseElement (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4778:17)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4788:19)
+      at JSXParserMixin.parseExprSubscripts (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOps (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10968:23)
+      at JSXParserMixin.parseMaybeConditional (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at /Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:39
+      at JSXParserMixin.allowInAnd (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12567:17)
+      at JSXParserMixin.parseParenAndDistinguishExpression (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11747:28)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11395:23)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4793:20)
+      at JSXParserMixin.parseExprSubscripts (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOpBaseRightExpr (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11050:34)
+      at JSXParserMixin.parseExprOpRightExpr (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11045:21)
+      at JSXParserMixin.parseExprOp (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11011:27)
+      at JSXParserMixin.parseExprOp (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11017:21)
+      at JSXParserMixin.parseExprOps (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10972:17)
+      at JSXParserMixin.parseMaybeConditional (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at JSXParserMixin.parseExpressionBase (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10848:23)
+      at /Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10844:39
+      at JSXParserMixin.allowInAnd (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseExpression (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10844:17)
+      at JSXParserMixin.jsxParseExpressionContainer (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4661:31)
+      at JSXParserMixin.jsxParseElementAt (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4740:36)
+      at JSXParserMixin.jsxParseElementAt (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4727:32)
+      at JSXParserMixin.jsxParseElement (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4778:17)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4788:19)
+      at JSXParserMixin.parseExprSubscripts (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOps (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10968:23)
+      at JSXParserMixin.parseMaybeConditional (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at /Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:39
+      at JSXParserMixin.allowInAnd (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12567:17)
+오후 2:38:03 [vite] (client) hmr update /src/pages/AdminPage.jsx, /src/index.css
+오후 2:38:03 [vite] Internal server error: /Users/test/KUS_Folder/Canva/BananaClone/frontend/src/pages/AdminPage.jsx: Adjacent JSX elements must be wrapped in an enclosing tag. Did you want a JSX fragment <>...</>? (563:10)
+
+  561 |             )}
+  562 |           </div>
+> 563 |           </div>
+      |           ^
+  564 |         )}
+  565 |
+  566 |         {/* 이미지 관리 */}
+  Plugin: vite:react-babel
+  File: /Users/test/KUS_Folder/Canva/BananaClone/frontend/src/pages/AdminPage.jsx:563:10
+  561|              )}
+  562|            </div>
+  563|            </div>
+     |            ^
+  564|          )}
+  565|  
+      at constructor (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:367:19)
+      at JSXParserMixin.raise (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:6624:19)
+      at JSXParserMixin.jsxParseElementAt (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4771:18)
+      at JSXParserMixin.jsxParseElement (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4778:17)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4788:19)
+      at JSXParserMixin.parseExprSubscripts (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOps (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10968:23)
+      at JSXParserMixin.parseMaybeConditional (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at /Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:39
+      at JSXParserMixin.allowInAnd (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12567:17)
+      at JSXParserMixin.parseParenAndDistinguishExpression (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11747:28)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11395:23)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4793:20)
+      at JSXParserMixin.parseExprSubscripts (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOpBaseRightExpr (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11050:34)
+      at JSXParserMixin.parseExprOpRightExpr (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11045:21)
+      at JSXParserMixin.parseExprOp (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11011:27)
+      at JSXParserMixin.parseExprOp (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11017:21)
+      at JSXParserMixin.parseExprOps (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10972:17)
+      at JSXParserMixin.parseMaybeConditional (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at JSXParserMixin.parseExpressionBase (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10848:23)
+      at /Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10844:39
+      at JSXParserMixin.allowInAnd (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseExpression (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10844:17)
+      at JSXParserMixin.jsxParseExpressionContainer (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4661:31)
+      at JSXParserMixin.jsxParseElementAt (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4740:36)
+      at JSXParserMixin.jsxParseElementAt (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4727:32)
+      at JSXParserMixin.jsxParseElement (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4778:17)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4788:19)
+      at JSXParserMixin.parseExprSubscripts (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOps (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10968:23)
+      at JSXParserMixin.parseMaybeConditional (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at /Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:39
+      at JSXParserMixin.allowInAnd (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12567:17)
+오후 2:38:03 [vite] Internal server error: /Users/test/KUS_Folder/Canva/BananaClone/frontend/src/pages/AdminPage.jsx: Adjacent JSX elements must be wrapped in an enclosing tag. Did you want a JSX fragment <>...</>? (563:10)
+
+  561 |             )}
+  562 |           </div>
+> 563 |           </div>
+      |           ^
+  564 |         )}
+  565 |
+  566 |         {/* 이미지 관리 */}
+  Plugin: vite:react-babel
+  File: /Users/test/KUS_Folder/Canva/BananaClone/frontend/src/pages/AdminPage.jsx:563:10
+  561|              )}
+  562|            </div>
+  563|            </div>
+     |            ^
+  564|          )}
+  565|  
+      at constructor (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:367:19)
+      at JSXParserMixin.raise (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:6624:19)
+      at JSXParserMixin.jsxParseElementAt (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4771:18)
+      at JSXParserMixin.jsxParseElement (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4778:17)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4788:19)
+      at JSXParserMixin.parseExprSubscripts (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOps (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10968:23)
+      at JSXParserMixin.parseMaybeConditional (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at /Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:39
+      at JSXParserMixin.allowInAnd (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12567:17)
+      at JSXParserMixin.parseParenAndDistinguishExpression (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11747:28)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11395:23)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4793:20)
+      at JSXParserMixin.parseExprSubscripts (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOpBaseRightExpr (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11050:34)
+      at JSXParserMixin.parseExprOpRightExpr (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11045:21)
+      at JSXParserMixin.parseExprOp (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11011:27)
+      at JSXParserMixin.parseExprOp (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11017:21)
+      at JSXParserMixin.parseExprOps (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10972:17)
+      at JSXParserMixin.parseMaybeConditional (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at JSXParserMixin.parseExpressionBase (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10848:23)
+      at /Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10844:39
+      at JSXParserMixin.allowInAnd (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseExpression (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10844:17)
+      at JSXParserMixin.jsxParseExpressionContainer (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4661:31)
+      at JSXParserMixin.jsxParseElementAt (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4740:36)
+      at JSXParserMixin.jsxParseElementAt (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4727:32)
+      at JSXParserMixin.jsxParseElement (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4778:17)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4788:19)
+      at JSXParserMixin.parseExprSubscripts (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOps (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10968:23)
+      at JSXParserMixin.parseMaybeConditional (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at /Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:39
+      at JSXParserMixin.allowInAnd (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12567:17)
+오후 2:38:07 [vite] (client) hmr update /src/pages/AdminPage.jsx, /src/index.css
+오후 2:38:07 [vite] Internal server error: /Users/test/KUS_Folder/Canva/BananaClone/frontend/src/pages/AdminPage.jsx: Adjacent JSX elements must be wrapped in an enclosing tag. Did you want a JSX fragment <>...</>? (563:10)
+
+  561 |             )}
+  562 |           </div>
+> 563 |           </div>
+      |           ^
+  564 |         )}
+  565 |
+  566 |         {/* 이미지 관리 */}
+  Plugin: vite:react-babel
+  File: /Users/test/KUS_Folder/Canva/BananaClone/frontend/src/pages/AdminPage.jsx:563:10
+  561|              )}
+  562|            </div>
+  563|            </div>
+     |            ^
+  564|          )}
+  565|  
+      at constructor (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:367:19)
+      at JSXParserMixin.raise (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:6624:19)
+      at JSXParserMixin.jsxParseElementAt (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4771:18)
+      at JSXParserMixin.jsxParseElement (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4778:17)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4788:19)
+      at JSXParserMixin.parseExprSubscripts (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOps (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10968:23)
+      at JSXParserMixin.parseMaybeConditional (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at /Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:39
+      at JSXParserMixin.allowInAnd (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12567:17)
+      at JSXParserMixin.parseParenAndDistinguishExpression (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11747:28)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11395:23)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4793:20)
+      at JSXParserMixin.parseExprSubscripts (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOpBaseRightExpr (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11050:34)
+      at JSXParserMixin.parseExprOpRightExpr (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11045:21)
+      at JSXParserMixin.parseExprOp (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11011:27)
+      at JSXParserMixin.parseExprOp (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11017:21)
+      at JSXParserMixin.parseExprOps (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10972:17)
+      at JSXParserMixin.parseMaybeConditional (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at JSXParserMixin.parseExpressionBase (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10848:23)
+      at /Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10844:39
+      at JSXParserMixin.allowInAnd (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseExpression (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10844:17)
+      at JSXParserMixin.jsxParseExpressionContainer (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4661:31)
+      at JSXParserMixin.jsxParseElementAt (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4740:36)
+      at JSXParserMixin.jsxParseElementAt (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4727:32)
+      at JSXParserMixin.jsxParseElement (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4778:17)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4788:19)
+      at JSXParserMixin.parseExprSubscripts (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOps (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10968:23)
+      at JSXParserMixin.parseMaybeConditional (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at /Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:39
+      at JSXParserMixin.allowInAnd (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12567:17)
+오후 2:38:07 [vite] Internal server error: /Users/test/KUS_Folder/Canva/BananaClone/frontend/src/pages/AdminPage.jsx: Adjacent JSX elements must be wrapped in an enclosing tag. Did you want a JSX fragment <>...</>? (563:10)
+
+  561 |             )}
+  562 |           </div>
+> 563 |           </div>
+      |           ^
+  564 |         )}
+  565 |
+  566 |         {/* 이미지 관리 */}
+  Plugin: vite:react-babel
+  File: /Users/test/KUS_Folder/Canva/BananaClone/frontend/src/pages/AdminPage.jsx:563:10
+  561|              )}
+  562|            </div>
+  563|            </div>
+     |            ^
+  564|          )}
+  565|  
+      at constructor (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:367:19)
+      at JSXParserMixin.raise (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:6624:19)
+      at JSXParserMixin.jsxParseElementAt (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4771:18)
+      at JSXParserMixin.jsxParseElement (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4778:17)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4788:19)
+      at JSXParserMixin.parseExprSubscripts (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOps (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10968:23)
+      at JSXParserMixin.parseMaybeConditional (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at /Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:39
+      at JSXParserMixin.allowInAnd (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12567:17)
+      at JSXParserMixin.parseParenAndDistinguishExpression (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11747:28)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11395:23)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4793:20)
+      at JSXParserMixin.parseExprSubscripts (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOpBaseRightExpr (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11050:34)
+      at JSXParserMixin.parseExprOpRightExpr (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11045:21)
+      at JSXParserMixin.parseExprOp (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11011:27)
+      at JSXParserMixin.parseExprOp (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11017:21)
+      at JSXParserMixin.parseExprOps (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10972:17)
+      at JSXParserMixin.parseMaybeConditional (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at JSXParserMixin.parseExpressionBase (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10848:23)
+      at /Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10844:39
+      at JSXParserMixin.allowInAnd (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseExpression (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10844:17)
+      at JSXParserMixin.jsxParseExpressionContainer (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4661:31)
+      at JSXParserMixin.jsxParseElementAt (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4740:36)
+      at JSXParserMixin.jsxParseElementAt (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4727:32)
+      at JSXParserMixin.jsxParseElement (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4778:17)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4788:19)
+      at JSXParserMixin.parseExprSubscripts (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOps (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10968:23)
+      at JSXParserMixin.parseMaybeConditional (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at /Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:39
+      at JSXParserMixin.allowInAnd (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12567:17)
+오후 2:38:09 [vite] (client) hmr update /src/pages/AdminPage.jsx, /src/index.css
+오후 2:38:09 [vite] Internal server error: /Users/test/KUS_Folder/Canva/BananaClone/frontend/src/pages/AdminPage.jsx: Adjacent JSX elements must be wrapped in an enclosing tag. Did you want a JSX fragment <>...</>? (563:10)
+
+  561 |             )}
+  562 |           </div>
+> 563 |           </div>
+      |           ^
+  564 |         )}
+  565 |
+  566 |         {/* 이미지 관리 */}
+  Plugin: vite:react-babel
+  File: /Users/test/KUS_Folder/Canva/BananaClone/frontend/src/pages/AdminPage.jsx:563:10
+  561|              )}
+  562|            </div>
+  563|            </div>
+     |            ^
+  564|          )}
+  565|  
+      at constructor (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:367:19)
+      at JSXParserMixin.raise (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:6624:19)
+      at JSXParserMixin.jsxParseElementAt (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4771:18)
+      at JSXParserMixin.jsxParseElement (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4778:17)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4788:19)
+      at JSXParserMixin.parseExprSubscripts (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOps (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10968:23)
+      at JSXParserMixin.parseMaybeConditional (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at /Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:39
+      at JSXParserMixin.allowInAnd (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12567:17)
+      at JSXParserMixin.parseParenAndDistinguishExpression (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11747:28)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11395:23)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4793:20)
+      at JSXParserMixin.parseExprSubscripts (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOpBaseRightExpr (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11050:34)
+      at JSXParserMixin.parseExprOpRightExpr (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11045:21)
+      at JSXParserMixin.parseExprOp (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11011:27)
+      at JSXParserMixin.parseExprOp (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11017:21)
+      at JSXParserMixin.parseExprOps (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10972:17)
+      at JSXParserMixin.parseMaybeConditional (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at JSXParserMixin.parseExpressionBase (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10848:23)
+      at /Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10844:39
+      at JSXParserMixin.allowInAnd (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseExpression (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10844:17)
+      at JSXParserMixin.jsxParseExpressionContainer (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4661:31)
+      at JSXParserMixin.jsxParseElementAt (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4740:36)
+      at JSXParserMixin.jsxParseElementAt (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4727:32)
+      at JSXParserMixin.jsxParseElement (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4778:17)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4788:19)
+      at JSXParserMixin.parseExprSubscripts (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOps (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10968:23)
+      at JSXParserMixin.parseMaybeConditional (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at /Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:39
+      at JSXParserMixin.allowInAnd (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12567:17)
+오후 2:38:09 [vite] Internal server error: /Users/test/KUS_Folder/Canva/BananaClone/frontend/src/pages/AdminPage.jsx: Adjacent JSX elements must be wrapped in an enclosing tag. Did you want a JSX fragment <>...</>? (563:10)
+
+  561 |             )}
+  562 |           </div>
+> 563 |           </div>
+      |           ^
+  564 |         )}
+  565 |
+  566 |         {/* 이미지 관리 */}
+  Plugin: vite:react-babel
+  File: /Users/test/KUS_Folder/Canva/BananaClone/frontend/src/pages/AdminPage.jsx:563:10
+  561|              )}
+  562|            </div>
+  563|            </div>
+     |            ^
+  564|          )}
+  565|  
+      at constructor (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:367:19)
+      at JSXParserMixin.raise (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:6624:19)
+      at JSXParserMixin.jsxParseElementAt (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4771:18)
+      at JSXParserMixin.jsxParseElement (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4778:17)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4788:19)
+      at JSXParserMixin.parseExprSubscripts (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOps (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10968:23)
+      at JSXParserMixin.parseMaybeConditional (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at /Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:39
+      at JSXParserMixin.allowInAnd (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12567:17)
+      at JSXParserMixin.parseParenAndDistinguishExpression (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11747:28)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11395:23)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4793:20)
+      at JSXParserMixin.parseExprSubscripts (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOpBaseRightExpr (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11050:34)
+      at JSXParserMixin.parseExprOpRightExpr (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11045:21)
+      at JSXParserMixin.parseExprOp (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11011:27)
+      at JSXParserMixin.parseExprOp (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11017:21)
+      at JSXParserMixin.parseExprOps (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10972:17)
+      at JSXParserMixin.parseMaybeConditional (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at JSXParserMixin.parseExpressionBase (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10848:23)
+      at /Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10844:39
+      at JSXParserMixin.allowInAnd (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseExpression (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10844:17)
+      at JSXParserMixin.jsxParseExpressionContainer (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4661:31)
+      at JSXParserMixin.jsxParseElementAt (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4740:36)
+      at JSXParserMixin.jsxParseElementAt (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4727:32)
+      at JSXParserMixin.jsxParseElement (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4778:17)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4788:19)
+      at JSXParserMixin.parseExprSubscripts (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOps (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10968:23)
+      at JSXParserMixin.parseMaybeConditional (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at /Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:39
+      at JSXParserMixin.allowInAnd (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12567:17)
+오후 2:38:25 [vite] (client) hmr update /src/pages/AdminPage.jsx, /src/index.css
+오후 2:38:25 [vite] Internal server error: /Users/test/KUS_Folder/Canva/BananaClone/frontend/src/pages/AdminPage.jsx: Adjacent JSX elements must be wrapped in an enclosing tag. Did you want a JSX fragment <>...</>? (563:10)
+
+  561 |             )}
+  562 |           </div>
+> 563 |           </div>
+      |           ^
+  564 |         )}
+  565 |
+  566 |         {/* 이미지 관리 */}
+  Plugin: vite:react-babel
+  File: /Users/test/KUS_Folder/Canva/BananaClone/frontend/src/pages/AdminPage.jsx:563:10
+  561|              )}
+  562|            </div>
+  563|            </div>
+     |            ^
+  564|          )}
+  565|  
+      at constructor (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:367:19)
+      at JSXParserMixin.raise (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:6624:19)
+      at JSXParserMixin.jsxParseElementAt (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4771:18)
+      at JSXParserMixin.jsxParseElement (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4778:17)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4788:19)
+      at JSXParserMixin.parseExprSubscripts (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOps (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10968:23)
+      at JSXParserMixin.parseMaybeConditional (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at /Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:39
+      at JSXParserMixin.allowInAnd (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12567:17)
+      at JSXParserMixin.parseParenAndDistinguishExpression (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11747:28)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11395:23)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4793:20)
+      at JSXParserMixin.parseExprSubscripts (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOpBaseRightExpr (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11050:34)
+      at JSXParserMixin.parseExprOpRightExpr (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11045:21)
+      at JSXParserMixin.parseExprOp (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11011:27)
+      at JSXParserMixin.parseExprOp (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11017:21)
+      at JSXParserMixin.parseExprOps (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10972:17)
+      at JSXParserMixin.parseMaybeConditional (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at JSXParserMixin.parseExpressionBase (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10848:23)
+      at /Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10844:39
+      at JSXParserMixin.allowInAnd (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseExpression (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10844:17)
+      at JSXParserMixin.jsxParseExpressionContainer (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4661:31)
+      at JSXParserMixin.jsxParseElementAt (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4740:36)
+      at JSXParserMixin.jsxParseElementAt (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4727:32)
+      at JSXParserMixin.jsxParseElement (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4778:17)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4788:19)
+      at JSXParserMixin.parseExprSubscripts (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOps (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10968:23)
+      at JSXParserMixin.parseMaybeConditional (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at /Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:39
+      at JSXParserMixin.allowInAnd (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12567:17)
+오후 2:38:25 [vite] Internal server error: /Users/test/KUS_Folder/Canva/BananaClone/frontend/src/pages/AdminPage.jsx: Adjacent JSX elements must be wrapped in an enclosing tag. Did you want a JSX fragment <>...</>? (563:10)
+
+  561 |             )}
+  562 |           </div>
+> 563 |           </div>
+      |           ^
+  564 |         )}
+  565 |
+  566 |         {/* 이미지 관리 */}
+  Plugin: vite:react-babel
+  File: /Users/test/KUS_Folder/Canva/BananaClone/frontend/src/pages/AdminPage.jsx:563:10
+  561|              )}
+  562|            </div>
+  563|            </div>
+     |            ^
+  564|          )}
+  565|  
+      at constructor (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:367:19)
+      at JSXParserMixin.raise (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:6624:19)
+      at JSXParserMixin.jsxParseElementAt (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4771:18)
+      at JSXParserMixin.jsxParseElement (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4778:17)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4788:19)
+      at JSXParserMixin.parseExprSubscripts (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOps (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10968:23)
+      at JSXParserMixin.parseMaybeConditional (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at /Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:39
+      at JSXParserMixin.allowInAnd (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12567:17)
+      at JSXParserMixin.parseParenAndDistinguishExpression (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11747:28)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11395:23)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4793:20)
+      at JSXParserMixin.parseExprSubscripts (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOpBaseRightExpr (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11050:34)
+      at JSXParserMixin.parseExprOpRightExpr (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11045:21)
+      at JSXParserMixin.parseExprOp (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11011:27)
+      at JSXParserMixin.parseExprOp (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11017:21)
+      at JSXParserMixin.parseExprOps (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10972:17)
+      at JSXParserMixin.parseMaybeConditional (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at JSXParserMixin.parseExpressionBase (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10848:23)
+      at /Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10844:39
+      at JSXParserMixin.allowInAnd (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseExpression (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10844:17)
+      at JSXParserMixin.jsxParseExpressionContainer (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4661:31)
+      at JSXParserMixin.jsxParseElementAt (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4740:36)
+      at JSXParserMixin.jsxParseElementAt (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4727:32)
+      at JSXParserMixin.jsxParseElement (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4778:17)
+      at JSXParserMixin.parseExprAtom (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:4788:19)
+      at JSXParserMixin.parseExprSubscripts (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11145:23)
+      at JSXParserMixin.parseUpdate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11130:21)
+      at JSXParserMixin.parseMaybeUnary (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:11110:23)
+      at JSXParserMixin.parseMaybeUnaryOrPrivate (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10963:61)
+      at JSXParserMixin.parseExprOps (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10968:23)
+      at JSXParserMixin.parseMaybeConditional (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10945:23)
+      at JSXParserMixin.parseMaybeAssign (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10895:21)
+      at /Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:39
+      at JSXParserMixin.allowInAnd (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12500:12)
+      at JSXParserMixin.parseMaybeAssignAllowIn (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:10864:17)
+      at JSXParserMixin.parseMaybeAssignAllowInOrVoidPattern (/Users/test/KUS_Folder/Canva/BananaClone/frontend/node_modules/@babel/parser/lib/index.js:12567:17)
+오후 2:38:55 [vite] (client) hmr update /src/pages/AdminPage.jsx, /src/index.css
+오후 2:39:02 [vite] (client) hmr update /src/pages/AdminPage.jsx, /src/index.css
+오후 2:39:18 [vite] (client) hmr update /src/pages/AdminPage.jsx, /src/index.css
+오후 2:39:27 [vite] (client) hmr update /src/pages/AdminPage.jsx, /src/index.css
+오후 2:39:27 [vite] (client) hmr update /src/pages/AdminPage.jsx, /src/index.css
+오후 2:39:35 [vite] (client) hmr update /src/pages/AdminPage.jsx, /src/index.css
+오후 2:39:38 [vite] (client) hmr update /src/pages/AdminPage.jsx, /src/index.css
+오후 2:39:50 [vite] (client) hmr update /src/pages/AdminPage.jsx, /src/index.css
+오후 2:39:50 [vite] (client) hmr update /src/pages/AdminPage.jsx, /src/index.css
+오후 2:51:17 [vite] (client) hmr update /src/pages/AdminPage.jsx, /src/index.css
+오후 2:51:19 [vite] (client) hmr update /src/pages/AdminPage.jsx, /src/index.css
+오후 2:51:19 [vite] (client) hmr update /src/pages/AdminPage.jsx, /src/index.css
+오후 2:51:36 [vite] (client) hmr update /src/pages/AdminPage.jsx, /src/index.css
+오후 2:52:50 [vite] (client) hmr update /src/pages/AdminPage.jsx, /src/index.css
+오후 2:53:36 [vite] (client) hmr update /src/pages/AdminPage.jsx, /src/index.css
+오후 2:53:58 [vite] (client) hmr update /src/pages/AdminPage.jsx, /src/index.css
+오후 2:56:02 [vite] (client) hmr update /src/pages/AdminPage.jsx, /src/index.css
+오후 2:56:20 [vite] (client) hmr update /src/pages/AdminPage.jsx, /src/index.css
+오후 2:59:11 [vite] (client) hmr update /src/pages/AdminPage.jsx, /src/index.css
+오후 2:59:15 [vite] (client) hmr update /src/pages/AdminPage.jsx, /src/index.css
+오후 2:59:15 [vite] (client) hmr update /src/pages/AdminPage.jsx, /src/index.css
+오후 2:59:27 [vite] (client) hmr update /src/pages/AdminPage.jsx, /src/index.css
+오후 2:59:39 [vite] (client) hmr update /src/pages/AdminPage.jsx, /src/index.css

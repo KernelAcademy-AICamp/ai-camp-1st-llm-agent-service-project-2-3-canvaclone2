@@ -1,0 +1,191 @@
+version: '3.8'
+
+services:
+  # MariaDB 데이터베이스
+  mariadb:
+    image: mariadb:11.3
+    container_name: bbanana-mariadb
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: bbanana
+      MYSQL_USER: bbanana
+      MYSQL_PASSWORD: bbanana
+      TZ: Asia/Seoul
+    ports:
+      - "3306:3306"
+    volumes:
+      - mariadb_data:/var/lib/mysql
+      - ./mariadb/init:/docker-entrypoint-initdb.d:ro
+      - ./init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    networks:
+      - bbanana-network
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+  # Zookeeper (Kafka 의존성)
+  zookeeper:
+    image: confluentinc/cp-zookeeper:7.5.0
+    container_name: bbanana-zookeeper
+    environment:
+      ZOOKEEPER_CLIENT_PORT: 2181
+      ZOOKEEPER_TICK_TIME: 2000
+    ports:
+      - "2181:2181"
+    volumes:
+      - zookeeper_data:/var/lib/zookeeper/data
+    networks:
+      - bbanana-network
+    healthcheck:
+      test: ["CMD", "nc", "-z", "localhost", "2181"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+  # Kafka
+  kafka:
+    image: confluentinc/cp-kafka:7.5.0
+    container_name: bbanana-kafka
+    depends_on:
+      - zookeeper
+    ports:
+      - "9094:9094"  # 외부 통신용
+      - "9093:9093"  # 내부 통신용
+    environment:
+      KAFKA_BROKER_ID: 1
+      KAFKA_ZOOKEEPER_CONNECT: zookeeper:2181
+      # 컨테이너 내부에서 실제로 리스닝하는 포트 설정
+      KAFKA_LISTENERS: PLAINTEXT://0.0.0.0:9094,PLAINTEXT_INTERNAL://0.0.0.0:9093
+      # 외부에서는 localhost:9094, 내부에서는 kafka:9093 사용
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://localhost:9094,PLAINTEXT_INTERNAL://kafka:9093
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: PLAINTEXT:PLAINTEXT,PLAINTEXT_INTERNAL:PLAINTEXT
+      KAFKA_INTER_BROKER_LISTENER_NAME: PLAINTEXT_INTERNAL
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_AUTO_CREATE_TOPICS_ENABLE: "true"
+      # 큰 이미지(base64) 전송을 위해 메시지 크기 제한 증가 (30MB)
+      KAFKA_MESSAGE_MAX_BYTES: 31457280
+      KAFKA_REPLICA_FETCH_MAX_BYTES: 31457280
+    volumes:
+      - kafka_data:/var/lib/kafka/data
+    networks:
+      - bbanana-network
+    healthcheck:
+      test: ["CMD", "kafka-broker-api-versions", "--bootstrap-server", "localhost:9094"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+  # Backend 서비스
+  backend:
+    build:
+      context: ..
+      dockerfile: Docker/backend.Dockerfile
+    container_name: bbanana-backend
+    depends_on:
+      mariadb:
+        condition: service_healthy
+      kafka:
+        condition: service_healthy
+    ports:
+      - "8080:8080"
+    environment:
+      # Spring 설정
+      SPRING_DATASOURCE_URL: jdbc:mariadb://mariadb:3306/bbanana?useUnicode=true&characterEncoding=utf8
+      SPRING_DATASOURCE_USERNAME: root
+      SPRING_DATASOURCE_PASSWORD: root
+      # Kafka 설정 (Docker 내부에서는 kafka:9093 사용)
+      KAFKA_BOOTSTRAP_SERVERS: kafka:9093
+      KAFKA_TOPIC_AI_GENERATION_REQUESTS: ${KAFKA_TOPIC_AI_GENERATION_REQUESTS:-ai-generation-requests}
+      KAFKA_TOPIC_AI_GENERATION_RESULTS: ${KAFKA_TOPIC_AI_GENERATION_RESULTS:-ai-generation-results}
+      # AWS S3 설정 (환경 변수로 주입)
+      AWS_ACCESS_KEY_ID: ${AWS_ACCESS_KEY_ID:-}
+      AWS_SECRET_ACCESS_KEY: ${AWS_SECRET_ACCESS_KEY:-}
+      AWS_REGION: ${AWS_REGION:-us-east-1}
+      AWS_S3_INPUT_BUCKET: ${AWS_S3_INPUT_BUCKET:-nc-ott-bucket-input}
+      AWS_S3_OUTPUT_BUCKET: ${AWS_S3_OUTPUT_BUCKET:-nc-ott-bucket-output}
+      # Storage/CDN Provider
+      STORAGE_PROVIDER: ${STORAGE_PROVIDER:-aws}
+      CDN_PROVIDER: ${CDN_PROVIDER:-aws}
+      # JWT 설정
+      JWT_SECRET: ${JWT_SECRET:-bbanana-secret-key-change-in-production-environment}
+      # 기타 설정
+      FFMPEG_PATH: ffmpeg
+      TEMP_DIR: /tmp/bbanana/
+    volumes:
+      - backend_temp:/tmp/bbanana
+    networks:
+      - bbanana-network
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://localhost:8080/api/health || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+  # AI Service (FastAPI)
+  ai-service:
+    build:
+      context: ..
+      dockerfile: Docker/ai-service.Dockerfile
+    container_name: bbanana-ai-service
+    depends_on:
+      kafka:
+        condition: service_healthy
+      mariadb:
+        condition: service_healthy
+    ports:
+      - "8001:8001"
+    environment:
+      # Kafka 설정 (Docker 내부에서는 kafka:9093 사용)
+      KAFKA_BOOTSTRAP_SERVERS: kafka:9093
+      KAFKA_TOPIC_REQUESTS: ${KAFKA_TOPIC_REQUESTS:-ai-generation-requests}
+      KAFKA_TOPIC_RESULTS: ${KAFKA_TOPIC_RESULTS:-ai-generation-results}
+      # Replicate API 설정
+      REPLICATE_IMAGE_API_KEY: ${REPLICATE_IMAGE_API_KEY:-}
+      REPLICATE_VIDEO_API_KEY: ${REPLICATE_VIDEO_API_KEY:-}
+      # 데이터베이스 설정 (선택사항)
+      DATABASE_URL: ${DATABASE_URL:-}
+    networks:
+      - bbanana-network
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://localhost:8001/health || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+  # Frontend 서비스
+  frontend:
+    build:
+      context: ..
+      dockerfile: Docker/frontend.Dockerfile
+    container_name: bbanana-frontend
+    depends_on:
+      - backend
+    ports:
+      - "3000:80"
+    networks:
+      - bbanana-network
+    restart: unless-stopped
+
+volumes:
+  mariadb_data:
+    driver: local
+  backend_temp:
+    driver: local
+  zookeeper_data:
+    driver: local
+  kafka_data:
+    driver: local
+
+networks:
+  bbanana-network:
+    driver: bridge
+

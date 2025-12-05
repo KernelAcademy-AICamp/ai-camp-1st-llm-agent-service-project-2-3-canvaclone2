@@ -1,0 +1,113 @@
+version: '3.8'
+
+# 개발용 Docker Compose 파일
+# 
+# 이 파일은 개발 환경에서 인프라 서비스만 Docker로 실행합니다.
+# 
+# ✅ Docker로 실행되는 서비스:
+#   - MariaDB (포트 3306)
+#   - Zookeeper (포트 2181) 
+#   - Kafka (포트 9092, 9093)
+#
+# ❌ Docker로 실행하지 않는 서비스 (로컬에서 직접 실행):
+#   - Backend (Spring Boot) → 로컬에서 실행: cd backend && ./run-dev.sh
+#   - Frontend (React) → 로컬에서 실행: cd frontend && npm run dev
+#   - AI Service (FastAPI) → 로컬에서 실행: cd ai-service && ./run.sh
+#
+# 개발 환경 실행 순서:
+#   1. 이 파일로 Docker 서비스 시작: ./docker-start.sh dev
+#   2. AI 서비스 시작 (별도 터미널): cd ../ai-service && ./run.sh
+#   3. Backend 시작 (별도 터미널): cd ../backend && ./run-dev.sh
+#   4. Frontend 시작 (별도 터미널): cd ../frontend && npm run dev
+
+services:
+  # MariaDB 데이터베이스
+  mariadb:
+    image: mariadb:11.3
+    container_name: bbanana-mariadb-dev
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: bbanana_dev
+      MYSQL_USER: root
+      MYSQL_PASSWORD: root
+      TZ: Asia/Seoul
+    ports:
+      - "3306:3306"
+    volumes:
+      - mariadb_dev_data:/var/lib/mysql
+      - ./mariadb/init:/docker-entrypoint-initdb.d:ro
+    networks:
+      - bbanana-dev-network
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+  # Zookeeper (Kafka 의존성)
+  zookeeper:
+    image: confluentinc/cp-zookeeper:7.5.0
+    container_name: bbanana-zookeeper-dev
+    environment:
+      ZOOKEEPER_CLIENT_PORT: 2181
+      ZOOKEEPER_TICK_TIME: 2000
+    ports:
+      - "2181:2181"
+    volumes:
+      - zookeeper_dev_data:/var/lib/zookeeper/data
+    networks:
+      - bbanana-dev-network
+    healthcheck:
+      test: ["CMD", "nc", "-z", "localhost", "2181"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+  # Kafka
+  kafka:
+    image: confluentinc/cp-kafka:7.5.0
+    container_name: bbanana-kafka-dev
+    depends_on:
+      - zookeeper
+    ports:
+      - "9094:9094"  # 외부 통신용 (9092 포트 충돌 회피를 위해 9094 사용)
+      - "9093:9093"  # 내부 통신용
+    environment:
+      KAFKA_BROKER_ID: 1
+      KAFKA_ZOOKEEPER_CONNECT: zookeeper:2181
+      # 컨테이너 내부에서 실제로 리스닝하는 포트 설정
+      KAFKA_LISTENERS: PLAINTEXT://0.0.0.0:9094,PLAINTEXT_INTERNAL://0.0.0.0:9093
+      # 외부에서는 localhost:9094, 내부에서는 kafka:9093 사용
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://localhost:9094,PLAINTEXT_INTERNAL://kafka:9093
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: PLAINTEXT:PLAINTEXT,PLAINTEXT_INTERNAL:PLAINTEXT
+      KAFKA_INTER_BROKER_LISTENER_NAME: PLAINTEXT_INTERNAL
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_AUTO_CREATE_TOPICS_ENABLE: "true"
+      # 큰 이미지(base64) 전송을 위해 메시지 크기 제한 증가 (30MB)
+      KAFKA_MESSAGE_MAX_BYTES: 31457280
+      KAFKA_REPLICA_FETCH_MAX_BYTES: 31457280
+    volumes:
+      - kafka_dev_data:/var/lib/kafka/data
+    networks:
+      - bbanana-dev-network
+    healthcheck:
+      test: ["CMD", "kafka-broker-api-versions", "--bootstrap-server", "localhost:9094"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+volumes:
+  mariadb_dev_data:
+    driver: local
+  zookeeper_dev_data:
+    driver: local
+  kafka_dev_data:
+    driver: local
+
+networks:
+  bbanana-dev-network:
+    driver: bridge
+

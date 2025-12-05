@@ -1,0 +1,23 @@
+<svg width="180" height="40" viewBox="0 0 180 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradientDark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#FF0050;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#FF6B00;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFD700;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- 비디오 아이콘 (숏츠 스타일 - 세로형) -->
+  <rect x="0" y="5" width="30" height="30" rx="6" fill="url(#gradientDark)"/>
+  <rect x="5" y="10" width="20" height="20" rx="4" fill="white" opacity="0.2"/>
+  <polygon points="15,17 15,23 20,20" fill="white"/>
+  
+  <!-- 텍스트 -->
+  <text x="38" y="28" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="white" letter-spacing="-0.3px">
+    Shorts Creator
+  </text>
+  
+  <!-- 작은 장식 점 -->
+  <circle cx="165" cy="15" r="2" fill="url(#gradientDark)" opacity="0.7"/>
+  <circle cx="170" cy="20" r="1.5" fill="url(#gradientDark)" opacity="0.5"/>
+</svg>
